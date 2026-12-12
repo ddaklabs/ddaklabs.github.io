@@ -146,3 +146,18 @@
     overview: /apps/sea-weather/
     support: /apps/sea-weather/support/
     privacy: /apps/sea-weather/privacy/
+
+- slug: gongsu-calculator
+  name: 공수비서
+  summary: 현장별 공수 기록과 지급처별 입금 대조
+  icon: /assets/images/gongsu-calculator-icon.png
+  platforms:
+    - Android
+  locales:
+    - code: ko-KR
+      path: ko-kr
+      label: 한국어
+  links:
+    overview: /apps/gongsu-calculator/
+    support: /apps/gongsu-calculator/support/
+    privacy: /apps/gongsu-calculator/privacy/
