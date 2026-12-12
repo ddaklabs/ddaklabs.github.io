@@ -21,12 +21,14 @@ privacy_url: /apps/gongsu-calculator/privacy/ko-kr/
 - **정산**에서 수당과 공제를 반영한 예상 수령액을 확인하세요. 돈을 나눠 받았다면 받은 만큼만 입력하세요. 남은 돈과 초과 입금을 따로 볼 수 있습니다.
 - **공수표 보내기**에서 선택한 지급처의 기록을 확인한 후 이미지나 엑셀로 공유하세요. 기간, 현장, 단가·금액·메모 포함 여부를 바꿀 수 있습니다.
 
-## Google Drive 백업과 복원
+## Google Drive™ 백업과 복원
 
-휴대폰을 바꿀 때 장부를 옮기려면 **설정 → 백업·복원·가져오기 → Google Drive 연결**에서 계정을 선택하세요. Google 로그인을 통해 백업 계정을 확인하고, 공수비서 전용 공간에만 접근해 장부와 설정 사본을 저장하고 다시 읽습니다. 다른 Drive 파일에는 접근하지 않습니다.
+휴대폰을 바꿀 때 장부를 옮기려면 **설정 → 백업·복원·가져오기 → Google Drive 연결**에서 계정을 선택하세요. Google 로그인을 통해 백업 계정을 확인하고, 공수비서 전용 공간에만 접근해 장부와 설정 사본을 저장하고 다시 읽습니다. 다른 Google Drive 파일에는 접근하지 않습니다.
 
 새 휴대폰에서 같은 계정으로 연결하면 백업 날짜와 근무 건수를 확인하고 장부를 복원할 수 있습니다. Google 계정을 연결하지 않아도 직접 백업 파일을 저장하고 불러올 수 있습니다.
 
 광고는 정산에서 여는 월간 요약 하단에만 표시됩니다.
 
 [개인정보처리방침](/apps/gongsu-calculator/privacy/ko-kr/) · [사용법과 고객지원](/apps/gongsu-calculator/support/ko-kr/) · [ddaklabs@gmail.com](mailto:ddaklabs@gmail.com)
+
+<small>Google Drive는 Google LLC의 상표입니다.</small>
